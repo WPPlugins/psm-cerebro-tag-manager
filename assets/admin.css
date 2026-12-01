@@ -1,0 +1,35 @@
+/* PSM Cerebro admin screen. Loaded on its own screen only. */
+.psmtm .psmtm-lead{max-width:760px;font-size:14px;color:#3c434a}
+.psmtm .psmtm-card{background:#fff;border:1px solid #dcdcde;border-radius:10px;padding:16px 20px;margin:16px 0;max-width:980px}
+.psmtm .psmtm-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.psmtm .psmtm-card-head h2{margin:0;font-size:16px}
+.psmtm .psmtm-pill{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.psmtm .psmtm-ok{background:#e7f6ec;color:#0a6b2f}
+.psmtm .psmtm-warn{color:#8a4b00}
+.psmtm .psmtm-pill.psmtm-warn{background:#fcf0e1}
+.psmtm .psmtm-off{background:#f0f0f1;color:#50575e}
+.psmtm .psmtm-note{color:#646970;font-size:13px}
+.psmtm .psmtm-grid label{display:block;margin:10px 0;font-weight:600}
+.psmtm .psmtm-grid label input[type=text],.psmtm .psmtm-grid label input[type=password],.psmtm .psmtm-grid label select{display:block;margin-top:4px;font-weight:400}
+.psmtm .psmtm-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.psmtm .psmtm-danger{color:#b32d2e}
+.psmtm .psmtm-presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:8px 0 14px}
+.psmtm .psmtm-presets legend{font-weight:600;margin-bottom:6px}
+.psmtm .psmtm-preset{display:block;border:1px solid #dcdcde;border-radius:8px;padding:10px 12px;cursor:pointer}
+.psmtm .psmtm-preset:has(input:checked){border-color:#2271b1;box-shadow:0 0 0 1px #2271b1}
+.psmtm .psmtm-preset strong{margin-left:4px}
+.psmtm .psmtm-preset span{display:block;color:#50575e;margin:4px 0}
+.psmtm .psmtm-preset code{font-size:11px;white-space:normal}
+.psmtm .psmtm-check{display:block;margin:8px 0}
+.psmtm .psmtm-result{border-left:4px solid #2271b1;background:#f6f7f7;padding:10px 14px;margin:12px 0}
+.psmtm .psmtm-plan li{margin:4px 0}
+.psmtm .psmtm-kind{display:inline-block;min-width:64px;font-size:11px;text-transform:uppercase;color:#50575e}
+.psmtm .psmtm-warnings li{list-style:disc;margin-left:18px}
+.psmtm .psmtm-facts li{list-style:disc;margin-left:18px}
+.psmtm .psmtm-steps{margin-left:18px}
+.psmtm .psmtm-why summary{cursor:pointer;font-weight:600;margin:10px 0}
+.psmtm .psmtm-code{background:#f6f7f7;border:1px solid #dcdcde;border-radius:6px;padding:10px;overflow:auto;white-space:pre}
+.psmtm .psmtm-drawer{margin-top:10px}
+.psmtm .psmtm-drawer>summary{cursor:pointer;font-weight:600;padding:8px 12px;border:1px solid #dcdcde;border-radius:8px;background:#f6f7f7}
+.psmtm .psmtm-drawer[open]>summary{margin-bottom:6px}
+.psmtm .psmtm-drawer h3{font-size:14px;margin:18px 0 6px}
